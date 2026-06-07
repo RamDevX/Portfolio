@@ -1,0 +1,116 @@
+.Home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 50px;
+    gap: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 50px;
+    color: white;
+
+}
+
+.Home img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    aspect-ratio: 1 / 1;
+    margin-right: 150px;
+    margin-top: 50px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.content button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    width: 150px;
+    background-color: rgb(5, 252, 63);
+    color: white;
+    height: 45px;
+}
+
+.content a {
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+    background-color: rgb(5, 252, 63);
+    font-size: 15px;
+}
+
+.content h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+
+}
+
+.content h2 {
+    font-size: 25px;
+    color: rgb(206, 198, 198);
+    margin-bottom: 20px;
+
+}
+
+.content p {
+    font-size: 18px;
+    color: rgb(122, 119, 119);
+    margin-bottom: 20px;
+
+}
+
+
+
+
+
+@media screen and (max-width: 768px) {
+
+    .Home {
+        flex-direction: column;
+
+        padding: 20px;
+        margin: 20px;
+        margin-top: 50px;
+    }
+
+
+
+    .Home img {
+        width: 300px;
+        height: 300px;
+        margin-bottom: 5px;
+        margin-top: 30px;
+        margin: 20px;
+    }
+
+    .content h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .content h2 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+
+    .content p {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .content button {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .content a {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+}

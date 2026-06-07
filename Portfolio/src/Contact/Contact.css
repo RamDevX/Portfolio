@@ -1,0 +1,155 @@
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 50px 20px;
+
+    color: white;
+}
+
+.contact h1 {
+    font-size: 40px;
+
+    margin-bottom: 20px;
+
+    text-decoration: underline 5px rgb(5, 252, 63);
+}
+
+.contact p {
+    margin-bottom: 40px;
+
+    color: rgb(180, 180, 180);
+
+    text-align: center;
+}
+
+.contact_form {
+    width: 100%;
+    max-width: 700px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.contact_form input,
+.contact_form textarea {
+    width: 100%;
+
+    padding: 15px;
+
+    border-radius: 10px;
+    border: 1px solid rgb(90, 90, 90);
+
+    background-color: #111;
+    color: white;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.contact_form input:focus,
+.contact_form textarea:focus {
+    border-color: rgb(5, 252, 63);
+}
+
+.contact_form button {
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: rgb(5, 252, 63);
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.contact_form button:hover {
+    opacity: 0.85;
+}
+
+.success_message {
+    margin-top: 20px;
+
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+    background-color: rgb(5, 252, 63);
+    color: white;
+
+    font-weight: 600;
+
+    animation: popup 0.5s ease;
+}
+
+@keyframes popup {
+
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* Responsive */
+
+@media screen and (max-width: 768px) {
+
+    .contact h1 {
+        font-size: 32px;
+    }
+
+    .contact p {
+        font-size: 15px;
+    }
+
+    .contact_form input,
+    .contact_form textarea {
+        font-size: 14px;
+    }
+}
+
+.success_message {
+    margin-top: 20px;
+
+    padding: 12px 20px;
+
+    border-radius: 10px;
+
+    background-color: rgb(5, 252, 63);
+    color: white;
+
+    font-weight: 600;
+
+    animation: popup 0.5s ease;
+}
+
+@keyframes popup {
+
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
